@@ -1,8 +1,8 @@
 # Todo App Avancée - ReactJS
 
 ## Auteurs
-- Bakary MAGASSA  
-- Hatri DICKO  
+- Bakary MAGASSA
+- Hatri DICKO
 
 ## Description
 Une application de gestion de tâches avancée permettant de :
@@ -12,6 +12,16 @@ Une application de gestion de tâches avancée permettant de :
 - Voir des statistiques (total, complétées, pourcentage)
 - Persistance des données dans le localStorage
 - Interface responsive pour PC et mobile
+
+## Fonctionnalités principales
+- Création, édition et suppression des tâches
+- Marquage des tâches comme complétées
+- Catégorisation des tâches par tags ou couleurs
+- Filtrage : toutes, actives, complétées
+- Recherche instantanée dans les tâches
+- Statistiques sur le nombre de tâches et le pourcentage complété
+- Sauvegarde automatique dans le localStorage
+- Design responsive adapté aux mobiles et PC
 
 ## Installation
 
