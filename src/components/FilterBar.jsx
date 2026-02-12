@@ -3,12 +3,11 @@ import { TaskContext } from "../context/TaskContext";
 
 function FilterBar() {
   const { filter, setFilter } = useContext(TaskContext);
-
   return (
-    <div className="filter-bar">
-      <button onClick={() => setFilter("all")} className={filter === "all" ? "active" : ""}>Toutes</button>
-      <button onClick={() => setFilter("active")} className={filter === "active" ? "active" : ""}>Actives</button>
-      <button onClick={() => setFilter("completed")} className={filter === "completed" ? "active" : ""}>Complétées</button>
+    <div style={{ display: "flex", gap: "5px", margin: "10px 0" }}>
+      <button onClick={() => setFilter("all")} style={{ backgroundColor: filter==="all"?"#3b82f6":"#eee" }}>Toutes</button>
+      <button onClick={() => setFilter("active")} style={{ backgroundColor: filter==="active"?"#3b82f6":"#eee" }}>Actives</button>
+      <button onClick={() => setFilter("completed")} style={{ backgroundColor: filter==="completed"?"#3b82f6":"#eee" }}>Complétées</button>
     </div>
   );
 }

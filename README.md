@@ -1,7 +1,10 @@
 # Todo App Avancée - ReactJS
 
 ## Auteurs
-- Bakary MAGASSA
+- Moussa BAGAYOKO
+- Ibrahim M DIARRA
+- Assitan SIDIBE
+- Mariam TRAORE
 - Hatri DICKO
 
 ## Description
@@ -27,4 +30,4 @@ Une application de gestion de tâches avancée permettant de :
 
 1. Cloner le projet :
 ```bash
-git clone https://github.com/BakaryMagassa/todo-react.git
+git clone https://github.com/EtudiatHatri/todo-list.git

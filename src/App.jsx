@@ -1,18 +1,24 @@
 import { TaskProvider } from "./context/TaskContext";
-import TaskForm from "./components/TaskForm";
 import TaskList from "./components/TaskList";
 import FilterBar from "./components/FilterBar";
 import SearchBar from "./components/SearchBar";
 import Stats from "./components/Stats";
+import { ClipboardDocumentListIcon } from "@heroicons/react/24/outline"; // 👈 import icône
 
 function App() {
   return (
     <TaskProvider>
-      <div className="container">
-        <h1>Todo App</h1>
-        <TaskForm />
-        <SearchBar />
-        <FilterBar />
+      <div className="app-container">
+        <h1 className="app-title">
+          <ClipboardDocumentListIcon 
+            style={{ width: "28px", height: "28px", marginRight: "8px", verticalAlign: "middle" }} 
+          />
+          Todo List
+        </h1>
+        <div className="controls">
+          <SearchBar />
+          <FilterBar />
+        </div>
         <Stats />
         <TaskList />
       </div>
