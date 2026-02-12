@@ -30,4 +30,4 @@ Une application de gestion de tâches avancée permettant de :
 
 1. Cloner le projet :
 ```bash
-git clone https://github.com/EtudiatHatri/todo-list.git
+git clone https://github.com/EtudiatHatri/todo-react-list.git
